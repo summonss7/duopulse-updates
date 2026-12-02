@@ -1,11 +1,11 @@
 {
-  "version": "1.1.4",
-  "notes": "",
-  "pub_date": "2026-12-01T14:54:11.151Z",
+  "version": "1.1.5",
+  "notes": "Правой кнопкой: «Открыть ссылку в новом окне» теперь первой строкой, «Перевести страницу» — под ним; скачивание субтитров: галочка «без тайм-кодов» включена по умолчанию",
+  "pub_date": "2026-12-02T04:52:18.923Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVROTZxSzNGZkU0SlR6OWlqd1R6emxCS2lYVWV0YU9PbWpielYxOXp6cVd2Y25PSHV4eWJ1SUNhbnlTVWp4NWFsM1BkOWZFZWdJSFBiUy9hZlUwOUpod0FWYjJOdU5IakFBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTM2ODUwCWZpbGU6RHVvUHVsc2VfMS4xLjRfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuMS40CkwzTHdWdU16SzRqd3RtS2RtcDVRd2Jad2ZmeUduRWUzSkxZZGpXOVdpRXFUWW9jekphSlFxTWRqZVd6M0FGUVo1N2NPZiszcS9qL0thZU9GRkxMeUJnPT0K",
-      "url": "https://summonss7.github.io/duopulse-updates/canary/DuoPulse_1.1.4_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVROTZxSzNGZkU0SlY5UWxPNVNGWFNPVnVNMlAxOWpST0xHdlhpOHlRVHB3T1NUY013WmZmamhTc1lNb1h0TXZmUjZ1K0V0Wlc5WkExTnpRY01rQnlrczdTWDIxazZFU0FBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTg3MTM4CWZpbGU6RHVvUHVsc2VfMS4xLjVfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuMS41Ck5XR0paVjZXOW45c0xuc2JtTlVLeHorVitpQjJqYlpjTGpGSERodXFFVmJha0Rpdk5FTGtBOUFqcTlMdmg1a3NKRU1ZVWFuZDZoSEpyNVFDaDRoMkFRPT0K",
+      "url": "https://summonss7.github.io/duopulse-updates/canary/DuoPulse_1.1.5_x64-setup.exe"
     }
   }
 }
