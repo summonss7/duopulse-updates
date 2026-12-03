@@ -1,7 +1,7 @@
 {
   "version": "1.1.6",
-  "notes": "Мобильная ветка: «назад» из плеера возвращает web-оверлей к выдаче YouTube (инкогнито тоже) — оверлей больше не остаётся на странице видео с рекламой; видео из выдачи всегда открывается новой отдельной вкладкой плеера. Десктоп — пересборка той же версии без изменений кода.",
-  "pub_date": "2026-12-03T10:53:53.351Z",
+  "notes": "",
+  "pub_date": "2026-12-03T11:05:35.276Z",
   "platforms": {
     "windows-x86_64": {
       "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVROTZxSzNGZkU0Slg2aEFPa1VneWlEYnVPT0Z4U1hqRHB2aWMwcjJ4Vk82emFra2Q3QUxEbGU0R2xmZDVxVGhEcU9wQWtZVWtLaEVKVTJTRm5RcmdMZDJOVnMzQTlKUVF3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2Mjk1MjMyCWZpbGU6RHVvUHVsc2VfMS4xLjZfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuMS42Cnl6MmpwVU5oZGxoTjhPRFdUbXRHNzZ3YjE4UDRzRE9KeTE0U2o2T0ExR3hlT25ublQ4dHloQmU2VFNaVzJydXVqdm43ZVpJUDlzSWF1QWhKQjhEMEFRPT0K",
