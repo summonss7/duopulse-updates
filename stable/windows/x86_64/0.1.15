@@ -1,7 +1,7 @@
 {
   "version": "1.1.21",
-  "notes": "Звук 5.1/7.1: Windows отдаёт браузеру 2 канала — DuoPulse честно показывает это и сам поднимает WebAudio-контекст до каналов устройства; тест-тон и баланс доходят до центра/саба/тыла",
-  "pub_date": "2026-12-13T17:15:52.496Z",
+  "notes": "",
+  "pub_date": "2026-12-13T17:19:53.662Z",
   "platforms": {
     "windows-x86_64": {
       "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVROTZxSzNGZkU0SlcvMk4zVXRLQ3dWTHpwenN2N0hqeDdhbkhEZnhLTHBsaXdONUtUUHRMZTZvMUlBZURuSVYvanh4Vld3b3BLRzNFZVFzbjJxMm1XZUpzaHZxSDlHNVF3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTgyMTUxCWZpbGU6RHVvUHVsc2VfMS4xLjIxX3g2NC1zZXR1cC5leGUJdmVyc2lvbjoxLjEuMjEKelRFSjh6WklIb3RFRTBhVGJGM1JoNjhSRXlQZUtnQUcwZWw3VkZiS3pvbVZsQ05Vb3pRZTh4N3hhdk5ubzJZdzRNUzNRLzBLRTltaVllNkpEdkJCQkE9PQo=",
