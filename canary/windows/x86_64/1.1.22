@@ -1,0 +1,11 @@
+{
+  "version": "1.1.22",
+  "notes": "Стартовая страница: плитки по центру можно удалять («✕» при ховере) и добавлять свои («+» — адрес и подпись), состав хранится в профиле",
+  "pub_date": "2026-12-13T22:13:46.840Z",
+  "platforms": {
+    "windows-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVROTZxSzNGZkU0SllXcWh5STB5QUVjSHdacmYvWXAxRzFTejQyeUhGL2F4RGZWQnJHcGZXekx5YlNRNGc0dGU1MDlyT2Zic3ZVNGNVME54NEVKN1hqT3haNEc3NGIxYmdNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MjAwMDI2CWZpbGU6RHVvUHVsc2VfMS4xLjIyX3g2NC1zZXR1cC5leGUJdmVyc2lvbjoxLjEuMjIKcG5PcTJzMHhvdllQaENuRlFaQ0d3a0wrcm5NREpsRHorSnZKTWk1aGtjREhqaTVYMGRLeW9YS0x0UkZPSHpKL21lUlpqQk5ZbG52SUcxMER6VUpGQWc9PQo=",
+      "url": "https://summonss7.github.io/duopulse-updates/canary/DuoPulse_1.1.22_x64-setup.exe"
+    }
+  }
+}
