@@ -1,11 +1,11 @@
 {
-  "version": "1.1.25",
-  "notes": "Закладки в папках: «Открыть в новой вкладке» и «Открыть в новом окне» в контекстном меню строки панели папки (паритет с чипом строки); мобильная ветка — меню long-press подтверждено внутри папок",
-  "pub_date": "2026-12-15T02:21:34.273Z",
+  "version": "1.1.26",
+  "notes": "",
+  "pub_date": "2026-12-15T22:16:30.310Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVROTZxSzNGZkU0SmNrSVRYOXgvUG9PUFo5SmF6RUlBcXpLV29JcGFVNXQzYmxYUFNYNXlSa0JHWldWcTJBQkhhSXpzMHRCRnlCKzhpYldzTUtaWDdaOXpReUpSM1VyNGdjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzAxMjkzCWZpbGU6RHVvUHVsc2VfMS4xLjI1X3g2NC1zZXR1cC5leGUJdmVyc2lvbjoxLjEuMjUKbDJURWF3N0xGUnVrWXVDb2pGSjRCWmlVbXFnWVFCUWc1OSs3c3lQMGk2R1ovbGRWWktQQ1BJWERiY042MXg2VW5NWGYreGF5RXRnQXNnMzA4Y3ZYQnc9PQo=",
-      "url": "https://summonss7.github.io/duopulse-updates/canary/DuoPulse_1.1.25_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVROTZxSzNGZkU0SmFzamdETE5WTnE3a2xnRnVLNkxxMS9ZaHBNK3kyRXNpYjdSMVJKV056MWo0L0VRejBmRkdLNE43bDRLZkg3Z3N3T3lKd3JFWkFSWGtpbWt2R01jTlFNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzcyOTg5CWZpbGU6RHVvUHVsc2VfMS4xLjI2X3g2NC1zZXR1cC5leGUJdmVyc2lvbjoxLjEuMjYKY3dDeWNicWV4QURJMXRsQVFyNHUyemVIQm9MSHAzUVZHRi9ZQ1o2d0dhM09yZ3dkWHZXcmdudmxld1RYcjlkRGZ6Ny9QcG9EUU9OcmRkMEJ0YzB1QlE9PQo=",
+      "url": "https://summonss7.github.io/duopulse-updates/canary/DuoPulse_1.1.26_x64-setup.exe"
     }
   }
 }
