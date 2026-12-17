@@ -1,0 +1,11 @@
+{
+  "version": "1.1.28",
+  "notes": "Субтитры на hdrezka-сайтах (mentalist-hdrezka.net и семье): дорожки плеера из конфига страницы сами попадают в дуо-набор — оригинал + перевод, без облака",
+  "pub_date": "2026-12-17T02:02:25.397Z",
+  "platforms": {
+    "windows-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVROTZxSzNGZkU0SmU1Nms4UU5lQXh3RTczLytES0cyS3dQQVVGTXJSeFJTVnlWWklwbkUvbHZiZnpUaXJHYkxvbXFsekIvTlF0QjJuQjY1NnVlZ1dKVXBzRW95eFlsaHdVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDcyOTQ0CWZpbGU6RHVvUHVsc2VfMS4xLjI4X3g2NC1zZXR1cC5leGUJdmVyc2lvbjoxLjEuMjgKRzREZXVmdXN3d0NiaEtkRWhiTTRpSTBqdnltTVI3R2ttZGhIdWE5MVJhOEcwanA5UXRSQ1NSTEwxZjhqN3FpODdUZktrNVN6dHpFKy9vYW1PRWpJQ1E9PQo=",
+      "url": "https://summonss7.github.io/duopulse-updates/stable/DuoPulse_1.1.28_x64-setup.exe"
+    }
+  }
+}
