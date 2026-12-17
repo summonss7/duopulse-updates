@@ -1,7 +1,7 @@
 {
   "version": "1.1.29",
   "notes": "Реклама в начале видео на xHamster режется снова — сеть сменила домены (interstitial-SDK, конфиг страницы). Субтитры YouTube: смена перевода/оригинала работает, ошибки загрузки видны тостом",
-  "pub_date": "2026-12-17T13:03:37.940Z",
+  "pub_date": "2026-12-17T17:14:30.738Z",
   "platforms": {
     "windows-x86_64": {
       "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVROTZxSzNGZkU0SlYvV1hpQXo4MnQyRnFjK0dzNUNUU2FqZzJFNGttdEh5ZXVIRGFoRHBTeFdvRTdtWmZmK2R5azZwcjZwdm5sM3hwSmVteW5HOHlCSDhzazJmM2tNK0FrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTEyNjE3CWZpbGU6RHVvUHVsc2VfMS4xLjI5X3g2NC1zZXR1cC5leGUJdmVyc2lvbjoxLjEuMjkKTHZTb0N3ZHRESXhUdlpXVXdDQWwzcjR1dXN4SDBubXpOSlN3Q3JvT0k1QkFPTDdZUS9FZWROanlDSkdWVE1kWFVYQU9ydE1yeDBPZ0xGSWNsZDRuQnc9PQo=",
