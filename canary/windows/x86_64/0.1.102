@@ -1,11 +1,11 @@
 {
-  "version": "1.1.28",
-  "notes": "",
-  "pub_date": "2026-12-17T02:05:32.103Z",
+  "version": "1.1.29",
+  "notes": "Реклама в начале видео на xHamster режется снова — сеть сменила домены (interstitial-SDK, конфиг страницы). Субтитры YouTube: смена перевода/оригинала работает, ошибки загрузки видны тостом",
+  "pub_date": "2026-12-17T13:03:37.940Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVROTZxSzNGZkU0SmU1Nms4UU5lQXh3RTczLytES0cyS3dQQVVGTXJSeFJTVnlWWklwbkUvbHZiZnpUaXJHYkxvbXFsekIvTlF0QjJuQjY1NnVlZ1dKVXBzRW95eFlsaHdVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDcyOTQ0CWZpbGU6RHVvUHVsc2VfMS4xLjI4X3g2NC1zZXR1cC5leGUJdmVyc2lvbjoxLjEuMjgKRzREZXVmdXN3d0NiaEtkRWhiTTRpSTBqdnltTVI3R2ttZGhIdWE5MVJhOEcwanA5UXRSQ1NSTEwxZjhqN3FpODdUZktrNVN6dHpFKy9vYW1PRWpJQ1E9PQo=",
-      "url": "https://summonss7.github.io/duopulse-updates/canary/DuoPulse_1.1.28_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVROTZxSzNGZkU0SlYvV1hpQXo4MnQyRnFjK0dzNUNUU2FqZzJFNGttdEh5ZXVIRGFoRHBTeFdvRTdtWmZmK2R5azZwcjZwdm5sM3hwSmVteW5HOHlCSDhzazJmM2tNK0FrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTEyNjE3CWZpbGU6RHVvUHVsc2VfMS4xLjI5X3g2NC1zZXR1cC5leGUJdmVyc2lvbjoxLjEuMjkKTHZTb0N3ZHRESXhUdlpXVXdDQWwzcjR1dXN4SDBubXpOSlN3Q3JvT0k1QkFPTDdZUS9FZWROanlDSkdWVE1kWFVYQU9ydE1yeDBPZ0xGSWNsZDRuQnc9PQo=",
+      "url": "https://summonss7.github.io/duopulse-updates/canary/DuoPulse_1.1.29_x64-setup.exe"
     }
   }
 }
