@@ -1,0 +1,11 @@
+{
+  "version": "1.1.31",
+  "notes": "",
+  "pub_date": "2026-12-18T07:58:12.477Z",
+  "platforms": {
+    "windows-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVROTZxSzNGZkU0SlpEaldES2pqZFFBR2Z0NUprcGkwZU5NeG1Ta2JISTQvTXZ2eXNKeCtiV0RpWHJnOFgvNFpZSU40d3J5UDkycVMvN1ZFYVZVRThOdVBScU9pdUVUdEEwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTgwNjkxCWZpbGU6RHVvUHVsc2VfMS4xLjMxX3g2NC1zZXR1cC5leGUJdmVyc2lvbjoxLjEuMzEKcFB5aFRNY1VnVUlVdVdIejk5MW9nOUp3YTZmRGNWT2FSeUYwcVkvb3FVaG1vU2tEUXFORDJaVncwU2NYZEVWcjJZU0FlY011VldkVU9TMWdKYm1sRGc9PQo=",
+      "url": "https://summonss7.github.io/duopulse-updates/stable/DuoPulse_1.1.31_x64-setup.exe"
+    }
+  }
+}
