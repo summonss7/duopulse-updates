@@ -1,0 +1,11 @@
+{
+  "version": "1.1.34",
+  "notes": "",
+  "pub_date": "2026-12-18T22:29:07.188Z",
+  "platforms": {
+    "windows-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVROTZxSzNGZkU0SmJTaUMxajl4akc4L0l5cEhEcXp5MDNwRm15akRRZ0V5WFRrNkM4TC9uWDZCY1Z1eWpTejB0dkRrMGtjcUtLRFlrUEp2L1dMZkdWNjFxNDV4L0VFWkFRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NjMyOTQ2CWZpbGU6RHVvUHVsc2VfMS4xLjM0X3g2NC1zZXR1cC5leGUJdmVyc2lvbjoxLjEuMzQKZFZ5SFJMWGtySFY4U2dMb1ZXR1hjOTA1VWJHUHg0Sm82MW1uR1F0bVg4dExTNCtpTHpoaThFTUg1NXZPT1NDb3VBcHB1dnRZa2dRL3p1Y1NuQ0ZkQWc9PQo=",
+      "url": "https://summonss7.github.io/duopulse-updates/canary/DuoPulse_1.1.34_x64-setup.exe"
+    }
+  }
+}
