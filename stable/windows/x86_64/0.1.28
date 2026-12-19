@@ -1,7 +1,7 @@
 {
   "version": "1.1.39",
-  "notes": "Видео теперь скачивается и с сайтов, которых не знает yt-dlp (hdrezka и прочие с плеером PlayerJS): DuoPulse читает потоки самой страницы и качает напрямую — качество, фрагмент, музыка, вшитые субтитры; без видео на странице — понятное объяснение (duopulse-297)",
-  "pub_date": "2026-12-19T18:29:23.810Z",
+  "notes": "",
+  "pub_date": "2026-12-19T18:32:18.996Z",
   "platforms": {
     "windows-x86_64": {
       "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVROTZxSzNGZkU0SlVBdVBJZ0lzUFYxcW44M3hBYkFpcnRGNExtNWlSeEdtMnB2YUxnTHhLaEt2aE5QQUdXdVBtc0NDTXdzTGNvTFFZK1JBMzJ2czZXTENLZCtGVWVqandJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NzA0OTYzCWZpbGU6RHVvUHVsc2VfMS4xLjM5X3g2NC1zZXR1cC5leGUJdmVyc2lvbjoxLjEuMzkKaTl4T1JOc2xWWHV3YlBROXRkSlN0R2R1enZUUUFWT2hzR3B5TytzOWZBN3FGejFtbmxuUkhlREd3dVBUSzN6UjRMWXdWbDg5M3YwTC9nbnFZUFJSQkE9PQo=",
