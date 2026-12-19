@@ -1,11 +1,11 @@
 {
-  "version": "1.1.37",
-  "notes": "",
-  "pub_date": "2026-12-19T09:03:28.068Z",
+  "version": "1.1.38",
+  "notes": "Перевод дуо-субтитров больше не пропадает: если серверный перевод YouTube недоступен (квота/бот-защита — «дорожка без cue»), вторая строка поднимается машинным переводом gtx от субтитров оригинала (в т.ч. для ручных дорожек с региональным кодом вроде en-US)",
+  "pub_date": "2026-12-19T16:51:10.956Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVROTZxSzNGZkU0SmNrMFJVZnh3YTZVT2JrZEVBN1ZYNVpac3hlbTlnR1c4OHMxWWNPbHV0aldVbU00NEVRTjFiMjZmNmNpWFZQbndaQ0x5VkZTTElBTXRKUlBuRlhJb1F3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NjcwODU0CWZpbGU6RHVvUHVsc2VfMS4xLjM3X3g2NC1zZXR1cC5leGUJdmVyc2lvbjoxLjEuMzcKMGhyaklXV3JsalVGQkZ2bU1TdDNwZlUvVWxxV3FjVjBVWHNqWE8vSXNWTnppeWEzK0JJQVBnZW0vYjVTc292UTZ3Vnd6ZVJabTdmR1U0MVBBVXpFQUE9PQo=",
-      "url": "https://summonss7.github.io/duopulse-updates/canary/DuoPulse_1.1.37_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVROTZxSzNGZkU0SlVKNjM4U1lLVU8yUjRtTTFDaFRENGVBSm9qTjhaeGo4L0lwT051OUFoZENwYUYzeGNkbzhUVHFtL2JmeXhiV0d5V1l2UENsdHV6eVRHVVFTNC9RbFFRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3Njk5MDcwCWZpbGU6RHVvUHVsc2VfMS4xLjM4X3g2NC1zZXR1cC5leGUJdmVyc2lvbjoxLjEuMzgKNThZVzgxNE5PSlhJTy83RzJJczBHTTBvdmt6N3dGT05aeTVQdno2Sk00ZlM2VHBkMkFQWXY5amFDMldFbXdnWmt4TnZUcVNRanZEdm1PUkxEdEh4Q2c9PQo=",
+      "url": "https://summonss7.github.io/duopulse-updates/canary/DuoPulse_1.1.38_x64-setup.exe"
     }
   }
 }
