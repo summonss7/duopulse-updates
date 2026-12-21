@@ -1,11 +1,11 @@
 {
-  "version": "2.0.2",
-  "notes": "",
-  "pub_date": "2026-12-21T14:07:21.458Z",
+  "version": "2.0.3",
+  "notes": "Мобильная версия: в листе выбора раздела для закладки появился скроллинг — длинный список папок больше не обрезается, вниз можно дойти и добавить в нужный раздел; вложенность папок показана деревом с направляющими линиями и иконками (duopulse-309)",
+  "pub_date": "2026-12-21T16:17:55.518Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVROTZxSzNGZkU0SlMxZUtCYUhJM2hETWtOM1NpNnBtcUoxN3ZRSHN0eWtoSFp6dVlGQ1JMaG92SmZFMUZJVnd5cGI2SlFHZ3FLZ25TR0Irc0tSK1BYdVBQZmlqTzZrd2dBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODU4NjYxCWZpbGU6RHVvUHVsc2VfMi4wLjJfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjIuMC4yCjE0N3hYRlNVdFg3ZFpRN1NFY2M5WjBTK1FSTGZKYUNPcU9EUzZLZnQvTHJ4UVFwY3lnQjhWTVBJdlB0T3JkOUlFMmY0NU9Kb2dsR3o5bjF3a244VEFRPT0K",
-      "url": "https://summonss7.github.io/duopulse-updates/stable/DuoPulse_2.0.2_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVROTZxSzNGZkU0SmM2N2lqb3h0NTByRi9IbHBvQUVPNDBpSUdoMVdmU2M5czV3bWQySDdaUDYrKzJNMW9rRER6aHZGT3RKMHFQMkNVK0xhcFhMNFBIZzBEb2J2dkduNkFZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODY5ODc0CWZpbGU6RHVvUHVsc2VfMi4wLjNfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjIuMC4zCmF6MzRWOEZITGJIOGU3ODRZMTJzbHhKR1BmYnJXNzl6WGZESVdnYmNoQU43RVdtdTYrQ2t0SWR3OVhYMHhxbUFBWXBuOU9zQiszR0tpQjZwblJyMEJ3PT0K",
+      "url": "https://summonss7.github.io/duopulse-updates/stable/DuoPulse_2.0.3_x64-setup.exe"
     }
   }
 }
