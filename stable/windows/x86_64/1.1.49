@@ -1,0 +1,11 @@
+{
+  "version": "1.1.49",
+  "notes": "Мобильная звёздочка избранного спрашивает раздел: тап ☆ в шапке web-оверлея и пункт «В закладки» меню открывают нижний лист выбора группы (дерево групп, «Новая группа…»), как на Windows",
+  "pub_date": "2026-12-21T05:38:05.137Z",
+  "platforms": {
+    "windows-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVROTZxSzNGZkU0SlQxcVVkdmNsNXNXNTJQWW1sUWMzeDR4NmtzNVZXdlJkb1FVSmxPMXRJSnRvODM4eWdqZUJ6enlZdjVJcU85VG1VeUtjWi9hY0l0aHlmQVRnbXcwM2dRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODMxNDg0CWZpbGU6RHVvUHVsc2VfMS4xLjQ5X3g2NC1zZXR1cC5leGUJdmVyc2lvbjoxLjEuNDkKWStDM0xRRThFOExYUWNneGNLeXBrTm1adnlvc3MveEZ0RUc2dlEwNFJta1ltdkxnVFlKSWVUbEZmaWNrVExJcG43ZEEzTWRGcms2NWQ1RE5sWHJMQVE9PQo=",
+      "url": "https://summonss7.github.io/duopulse-updates/stable/DuoPulse_1.1.49_x64-setup.exe"
+    }
+  }
+}
