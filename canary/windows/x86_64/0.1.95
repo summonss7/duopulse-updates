@@ -1,11 +1,11 @@
 {
-  "version": "1.1.49",
+  "version": "2.0.2",
   "notes": "",
-  "pub_date": "2026-12-21T05:40:44.647Z",
+  "pub_date": "2026-12-21T13:11:02.316Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVROTZxSzNGZkU0SlQxcVVkdmNsNXNXNTJQWW1sUWMzeDR4NmtzNVZXdlJkb1FVSmxPMXRJSnRvODM4eWdqZUJ6enlZdjVJcU85VG1VeUtjWi9hY0l0aHlmQVRnbXcwM2dRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODMxNDg0CWZpbGU6RHVvUHVsc2VfMS4xLjQ5X3g2NC1zZXR1cC5leGUJdmVyc2lvbjoxLjEuNDkKWStDM0xRRThFOExYUWNneGNLeXBrTm1adnlvc3MveEZ0RUc2dlEwNFJta1ltdkxnVFlKSWVUbEZmaWNrVExJcG43ZEEzTWRGcms2NWQ1RE5sWHJMQVE9PQo=",
-      "url": "https://summonss7.github.io/duopulse-updates/canary/DuoPulse_1.1.49_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVROTZxSzNGZkU0SlMxZUtCYUhJM2hETWtOM1NpNnBtcUoxN3ZRSHN0eWtoSFp6dVlGQ1JMaG92SmZFMUZJVnd5cGI2SlFHZ3FLZ25TR0Irc0tSK1BYdVBQZmlqTzZrd2dBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODU4NjYxCWZpbGU6RHVvUHVsc2VfMi4wLjJfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjIuMC4yCjE0N3hYRlNVdFg3ZFpRN1NFY2M5WjBTK1FSTGZKYUNPcU9EUzZLZnQvTHJ4UVFwY3lnQjhWTVBJdlB0T3JkOUlFMmY0NU9Kb2dsR3o5bjF3a244VEFRPT0K",
+      "url": "https://summonss7.github.io/duopulse-updates/canary/DuoPulse_2.0.2_x64-setup.exe"
     }
   }
 }
