@@ -1,7 +1,7 @@
 {
   "version": "2.0.4",
-  "notes": "Иконка сайта обновляется в строке закладок и вкладке сразу после замены; меню папки закладок открывается наведением и закрывается само при уходе курсора",
-  "pub_date": "2026-12-21T18:11:57.530Z",
+  "notes": "",
+  "pub_date": "2026-12-21T18:14:39.506Z",
   "platforms": {
     "windows-x86_64": {
       "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVROTZxSzNGZkU0SldOdkI3YWtZelU3TjRRS3J5Vlo2Mm56N0YvRndtWXRqUWRmbjNLUnp4ejA5YmRRYzNvQURPaGlDNEhSRGlGNkJ0UVh2alRBNS9xQ2VJcUFYMjVwYndBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODc2NzE2CWZpbGU6RHVvUHVsc2VfMi4wLjRfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjIuMC40CkRrbXBzSU5IUzhJYW5rRWh2bWU1Yk83QWI5a0xVdlBaNTJBMXkwNTVWbVAxaWl2L04xaXNQV3dSN2MwZi9YSCtOKzBTeDBjL3Jic2NzTDRrM1I0NkNRPT0K",
