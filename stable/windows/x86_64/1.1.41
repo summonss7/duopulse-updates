@@ -1,11 +1,11 @@
 {
-  "version": "2.0.15",
-  "notes": "",
-  "pub_date": "2026-12-24T14:10:02.929Z",
+  "version": "2.0.16",
+  "notes": "Shorts: отдельный масштаб субтитров (по умолчанию в полтора раза крупнее — слайдер в панели субтитров и в настройках); скачанные видео с субтитрами — тот же вид, что при просмотре (подложка, кегль, Shorts)",
+  "pub_date": "2026-12-24T19:18:13.970Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVROTZxSzNGZkU0Slc2b3g4dlVtU2dlYXBHWktSelJIbzl5WW5JeDhEM0ZiZU51eEhOSk1TdjFkdWNJQm1SVWlnSW8xRW1QTFdjK2N1QithR2JyOEZWVmcxdnd5SXhJTlFvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTIxMTE2CWZpbGU6RHVvUHVsc2VfMi4wLjE1X3g2NC1zZXR1cC5leGUJdmVyc2lvbjoyLjAuMTUKeHEyWExoamI2NGxXREdRaVdWZnJoQVJVSkNienYrUWNJWTNqbkN6Rmg3NnozTFg5Wmt5em9tRnVCQ2poL2ZFYSs2NGNqcUVwbWRLODQ1T3daWm1XQ2c9PQo=",
-      "url": "https://summonss7.github.io/duopulse-updates/stable/DuoPulse_2.0.15_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVROTZxSzNGZkU0SmJ5dEE1SElhZDJ5ODR6ZG5ZN0xDQzVleHo0NjRBWXFvR3ZMTFZTbmNLMjZrZDRqd3NtdU9rMDJBVWlDSFNhQ2hCM1lHdkJYUStXWHlxQmRlbHBlS0EwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTM5ODkzCWZpbGU6RHVvUHVsc2VfMi4wLjE2X3g2NC1zZXR1cC5leGUJdmVyc2lvbjoyLjAuMTYKS3lBNlk2cy9ESEg5T0dZMHJ4Q2Q5REU0d05udm9ZMWVLdXp0WVhWWmhHQmdoV0tuby95cGFmQ2tPR0xTL2o5Q3FCMVkwYVByZHlkN0JEWUNPVEIxQVE9PQo=",
+      "url": "https://summonss7.github.io/duopulse-updates/stable/DuoPulse_2.0.16_x64-setup.exe"
     }
   }
 }
