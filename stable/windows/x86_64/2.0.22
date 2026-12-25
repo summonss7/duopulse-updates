@@ -1,0 +1,11 @@
+{
+  "version": "2.0.22",
+  "notes": "Файл, открытый из Проводника (видео, изображение, PDF, документ), поднимает окно DuoPulse: свёрнутое разворачивается и выходит на передний план",
+  "pub_date": "2026-12-25T21:35:48.926Z",
+  "platforms": {
+    "windows-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVROTZxSzNGZkU0SmRjR2pkY3NDeE5ScXBPUkxKNGc2bUdad2NMandpU0JNS1czNmhTaTVoRE5ac2twVi9mVkRzTkNUQnVyZWYvSGdBcDRSRENwYytYQ3JzTlBwdStTZndRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MjM0NTQ4CWZpbGU6RHVvUHVsc2VfMi4wLjIyX3g2NC1zZXR1cC5leGUJdmVyc2lvbjoyLjAuMjIKN1kxc0pYeExiVk5weEc3dkw5dnNyWFlBdnRJOU55czF6MlVIN1lXTTlKY2YzZTVySEV3MzJUdUY1UnQ5YnVDZFdGenhrS1NqaWN0K0FCN0J3NlUwREE9PQo=",
+      "url": "https://summonss7.github.io/duopulse-updates/stable/DuoPulse_2.0.22_x64-setup.exe"
+    }
+  }
+}
