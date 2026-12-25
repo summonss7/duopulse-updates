@@ -1,11 +1,11 @@
 {
-  "version": "2.0.20",
-  "notes": "Сортировка закладок на виду (Windows): в панели папки — строка «⇅ Сортировка» (по алфавиту и в обратном порядке, по дате — новые или старые первыми), сортировка строки закладок — правой кнопкой по чипу → «Сортировать закладки»",
-  "pub_date": "2026-12-25T14:21:05.929Z",
+  "version": "2.0.21",
+  "notes": "Создать раздел… в меню раздела закладок — новая папка сразу под выбранной; наведение папок после перетаскивания снова работает; исправлен двойной запуск пунктов меню вылета подпапки",
+  "pub_date": "2026-12-25T16:59:14.031Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVROTZxSzNGZkU0SmJFY05LYWc3QTVTNEY3SjZrQlNYNys2THI1SDE2b2NzRUF6V1pHR3FnVU9hVklYN29zdUdzRTltZkU5eDZIcmRoSmp6bE1aaFU1QUJjM0VPVXdUSndJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MjA4MTI1CWZpbGU6RHVvUHVsc2VfMi4wLjIwX3g2NC1zZXR1cC5leGUJdmVyc2lvbjoyLjAuMjAKRS9SSnBkdDdoNWIxWnBYMUpwb2dhN2YwVXFUSW5zd3lkWUJHcWpRTC93UWVnSjd6bXZRODkrMyswTEdRMjhkUERmMW0xaFhmVVVxbyt1RFg3bi8wQ1E9PQo=",
-      "url": "https://summonss7.github.io/duopulse-updates/canary/DuoPulse_2.0.20_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVROTZxSzNGZkU0SlJRSWg4U2FENXFhOW5xUWNSV0gyczhHTjV0TXVPOTJqd0NpTnI0R3pSc2NmZTZ5Si9tZmxpdTRlRHg1QkJLcWlCbllGcnBwSmdweXgvMjdsMCtmRlFvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MjE3OTUzCWZpbGU6RHVvUHVsc2VfMi4wLjIxX3g2NC1zZXR1cC5leGUJdmVyc2lvbjoyLjAuMjEKbEZMazJ6c0V3czlXaDNleVF6UVR2cUxuSlYvSW5aeGU5ZDhTa054Vkk5MW5YVFlqRE15eW41TDdyUmdDVFpZWGxCays4Z0J6dm4wb2tSVkpqVFVsQVE9PQo=",
+      "url": "https://summonss7.github.io/duopulse-updates/canary/DuoPulse_2.0.21_x64-setup.exe"
     }
   }
 }
