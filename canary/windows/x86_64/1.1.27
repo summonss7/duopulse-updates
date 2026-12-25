@@ -1,11 +1,11 @@
 {
-  "version": "2.0.16",
-  "notes": "Shorts: отдельный масштаб субтитров (по умолчанию в полтора раза крупнее — слайдер в панели субтитров и в настройках); скачанные видео с субтитрами — тот же вид, что при просмотре (подложка, кегль, Shorts)",
-  "pub_date": "2026-12-24T19:33:46.778Z",
+  "version": "2.0.18",
+  "notes": "Выбор папки при добавлении закладки (звёздочка) — панель с деревом групп, как в мобильной версии: отступы, направляющие линии и иконки папок, длинное дерево прокручивается; новая группа создаётся прямо в панели",
+  "pub_date": "2026-12-25T09:40:52.460Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVROTZxSzNGZkU0SmJ5dEE1SElhZDJ5ODR6ZG5ZN0xDQzVleHo0NjRBWXFvR3ZMTFZTbmNLMjZrZDRqd3NtdU9rMDJBVWlDSFNhQ2hCM1lHdkJYUStXWHlxQmRlbHBlS0EwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTM5ODkzCWZpbGU6RHVvUHVsc2VfMi4wLjE2X3g2NC1zZXR1cC5leGUJdmVyc2lvbjoyLjAuMTYKS3lBNlk2cy9ESEg5T0dZMHJ4Q2Q5REU0d05udm9ZMWVLdXp0WVhWWmhHQmdoV0tuby95cGFmQ2tPR0xTL2o5Q3FCMVkwYVByZHlkN0JEWUNPVEIxQVE9PQo=",
-      "url": "https://summonss7.github.io/duopulse-updates/canary/DuoPulse_2.0.16_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVROTZxSzNGZkU0SlczVmU4N3RqbUtsa2Y2S2E5akh4ZlNyL0RvU2I3UGdaOUpEbTNMQitYZ0s1dzVqeEN3WnYwS0RvYjRwL0ZQWDNyNnF2VFl0aWY5Ni95R2lEV0t3ZGdvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTkxNjUxCWZpbGU6RHVvUHVsc2VfMi4wLjE4X3g2NC1zZXR1cC5leGUJdmVyc2lvbjoyLjAuMTgKVmVwVnpyN2lmKzhnblFSeFBFZ1FITGhHYXgwUnBCS0ZXN0NLY0VNcE1zcjBuOFpRUHR5NWJDK3M1dFU3aDd4Ym4rWlVhK0x2aHZkbVhaM0NEV3hzQkE9PQo=",
+      "url": "https://summonss7.github.io/duopulse-updates/canary/DuoPulse_2.0.18_x64-setup.exe"
     }
   }
 }
