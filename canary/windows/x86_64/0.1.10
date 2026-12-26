@@ -1,11 +1,11 @@
 {
-  "version": "2.0.24",
-  "notes": "Мобильная версия: «Открыть в новой вкладке» больше не переключает на вкладку — видео YouTube открывается ленивой вкладкой плеера, ссылки — фоновой вкладкой (можно набрать вкладки с главной YouTube и смотреть потом); субтитры YouTube на телефоне надёжнее — запасной клиент при отказе основного и повтор при пустом теле дорожки.",
-  "pub_date": "2026-12-26T06:58:05.905Z",
+  "version": "2.0.25",
+  "notes": "duopulse-338: фрагмент загрузки режется точно (пустое начало — с самого начала); синк одноимённых папок закладок «AI» внутри «AI»; реклама YouTube не проскакивает между роликами",
+  "pub_date": "2026-12-26T12:45:33.779Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVROTZxSzNGZkU0SmFXYWZkR2N1SWxmZFpxSVlxYVFYVlZQYVluUGc3MlgzTHZqQWtGMVd1N0JuQ3ZzaVJmYTRvK3lTU01OTFlxWXNERWNmVGhFQlBIUWxLZnRpVDU0aGdRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MjY3OTg3CWZpbGU6RHVvUHVsc2VfMi4wLjI0X3g2NC1zZXR1cC5leGUJdmVyc2lvbjoyLjAuMjQKK01TYTVPSmo5QWhRaTkrSnZHWWt4L29VWVQwL3VEQTA1emtkUVBmUXJ2WExjYUx0RHp4c3Y1YW8xNmpaT3RiL0tXUEk5NVhPcit1ZmxaVklNdlBaQ3c9PQo=",
-      "url": "https://summonss7.github.io/duopulse-updates/canary/DuoPulse_2.0.24_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVROTZxSzNGZkU0SmFFYmdMT09Ld2kzL1FDeVdHWVhsa3NjWFJPZE1jaWpoTGxEU0F4M1crblhMQ1pQa3F2N2dHY2xiUjR3R3dMenZSVEx2ZHlhK29ZaTBlQVdkbDVvdndBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4Mjg5MTMyCWZpbGU6RHVvUHVsc2VfMi4wLjI1X3g2NC1zZXR1cC5leGUJdmVyc2lvbjoyLjAuMjUKTU1KLzlNMTg1Mjg0Q0t1cmF0VkRudjZ2SmhMNUEyTEJPZVVnUEJWeS96NFFGOThnTjdvZ05yOXA2VkZXNCtiUVZGN0gydjN6Ukx3aXNIenFBQWRpQmc9PQo=",
+      "url": "https://summonss7.github.io/duopulse-updates/canary/DuoPulse_2.0.25_x64-setup.exe"
     }
   }
 }
