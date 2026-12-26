@@ -1,7 +1,7 @@
 {
   "version": "2.0.23",
   "notes": "Скачанное видео — без дыр: если сервер при загрузке рвал сегменты (чаще, когда качаются несколько серий сразу), DuoPulse замечает потерю и перекачивает файл; неустранимая потеря — честная ошибка «Файл скачан с потерями», файл остаётся. Раньше такое видео замирало, а потом субтитры и звук не совпадали (duopulse-334)",
-  "pub_date": "2026-12-26T01:21:03.063Z",
+  "pub_date": "2026-12-26T01:26:05.178Z",
   "platforms": {
     "windows-x86_64": {
       "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVROTZxSzNGZkU0SmNxQ0N4VFJLMkdMbHBsNFMrTzFyRXpHa2dOUWUwUWV5eng2YXVnSXczVjdQdkFxYUZYMzNLcVhWM3plQTdQQ0lRTkpRSUoxSG5LODB2a0lsRGhtbUFjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MjQ4MDYyCWZpbGU6RHVvUHVsc2VfMi4wLjIzX3g2NC1zZXR1cC5leGUJdmVyc2lvbjoyLjAuMjMKNVVMT2t0aGJUcEo1dk1ObjZENUxhcTBqSCt3YWNBaytQcDJQVWlSOG80VzZJVTJTOGdNZFBGSFZjZUladHdWMWxoT3JSeDF6ZlAzeEphTWJtd0xpQ2c9PQo=",
