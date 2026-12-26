@@ -1,0 +1,11 @@
+{
+  "version": "2.0.26",
+  "notes": "Первый запрос новой вкладки — с Chrome-идентичностью: вкладка с адресом сайта больше не обгоняет подмену браузера (сайты с защитой от ботов открываются сразу, без заглушки); инкогнито-вкладка с адресом, ленивые и фоновые вкладки, окна приложений — та же схема",
+  "pub_date": "2026-12-26T20:36:56.789Z",
+  "platforms": {
+    "windows-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVROTZxSzNGZkU0SlJ3ejhXRjVCUGhPc3NJUk4vQzhKajNacDdBbDN2eGFINGhTZkNqajVKOFJ0WSsrUEx4UlpmclBhVDRTUzNZYlpSMkNMYmRCVjVxdlI2Z0hqeHhMSlEwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MzE3NDE1CWZpbGU6RHVvUHVsc2VfMi4wLjI2X3g2NC1zZXR1cC5leGUJdmVyc2lvbjoyLjAuMjYKSHpycUNWcFBCaTh3a3paNTdvL2dsblBkQmVlR2d3M3ZXdGkvL3d0a09SelkwUWQybmlyZ3RHUTU2Skd6UHRZVFYxQ015SHpmV1pPaUlJU0FOVlZJQmc9PQo=",
+      "url": "https://summonss7.github.io/duopulse-updates/canary/DuoPulse_2.0.26_x64-setup.exe"
+    }
+  }
+}
