@@ -1,7 +1,7 @@
 {
   "version": "2.0.25",
   "notes": "duopulse-338: фрагмент загрузки режется точно (пустое начало — с самого начала); синк одноимённых папок закладок «AI» внутри «AI»; реклама YouTube не проскакивает между роликами",
-  "pub_date": "2026-12-26T12:45:33.779Z",
+  "pub_date": "2026-12-26T13:05:29.214Z",
   "platforms": {
     "windows-x86_64": {
       "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVROTZxSzNGZkU0SmFFYmdMT09Ld2kzL1FDeVdHWVhsa3NjWFJPZE1jaWpoTGxEU0F4M1crblhMQ1pQa3F2N2dHY2xiUjR3R3dMenZSVEx2ZHlhK29ZaTBlQVdkbDVvdndBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4Mjg5MTMyCWZpbGU6RHVvUHVsc2VfMi4wLjI1X3g2NC1zZXR1cC5leGUJdmVyc2lvbjoyLjAuMjUKTU1KLzlNMTg1Mjg0Q0t1cmF0VkRudjZ2SmhMNUEyTEJPZVVnUEJWeS96NFFGOThnTjdvZ05yOXA2VkZXNCtiUVZGN0gydjN6Ukx3aXNIenFBQWRpQmc9PQo=",
