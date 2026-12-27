@@ -1,0 +1,11 @@
+{
+  "version": "2.0.29",
+  "notes": "Внутренние страницы и панели браузера защищены политикой Content Security Policy (duopulse-341)",
+  "pub_date": "2026-12-27T11:17:08.884Z",
+  "platforms": {
+    "windows-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVROTZxSzNGZkU0SmViakw0ZUI0cnNkcnZyTEV3U1FON21MZmNSWDZxdXlKV3k3a0xaNlRZZDRNWnZPRktFd05uSUl0ZzlTSDJJWEQ5dCtYNXB0Wm9FN2hWSXpDaEdaSUE4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MzcwMjI4CWZpbGU6RHVvUHVsc2VfMi4wLjI5X3g2NC1zZXR1cC5leGUJdmVyc2lvbjoyLjAuMjkKQ0diL25SZm55eDhxdGhpVzJoMzBhNE9VRVlNcmFsQ25CQlBYU3czVFZmZVErZFViU0hNRkFySTV6K3ZjcGhZb3QzZnhlNStxbEZEZVJYYi94UVZ0QWc9PQo=",
+      "url": "https://summonss7.github.io/duopulse-updates/canary/DuoPulse_2.0.29_x64-setup.exe"
+    }
+  }
+}
