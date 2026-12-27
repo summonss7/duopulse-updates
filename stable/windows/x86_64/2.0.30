@@ -1,0 +1,11 @@
+{
+  "version": "2.0.30",
+  "notes": "Самообучение блокировщика больше не верит странице: выученное правило действует только на сайте, который его доложил, у самообучения есть потолки, а в «Диагностике» появился список выученного с кнопкой «Очистить» (duopulse-342)",
+  "pub_date": "2026-12-27T16:19:54.971Z",
+  "platforms": {
+    "windows-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVROTZxSzNGZkU0SmFzM1hBdUVKK25ScmdNejY2NHdXMHJRUzFDME40bjRVN0J3Y1ltNi9FSDZ3d2NtdzFJbS9SZzhtcnZ1NHVsZW9vUVBVUTN3RzBHODNzNW9tUTZzRXdBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4Mzg4Mzk0CWZpbGU6RHVvUHVsc2VfMi4wLjMwX3g2NC1zZXR1cC5leGUJdmVyc2lvbjoyLjAuMzAKdDE4TDhTMUphMzByeDR2NEdTcEowL05xZXpIMndmV1lEK1FHay9oNkVMdVU3dUVvMmk3ZEl6UnU2ajZJNGNFNkhmbDNIdlZKckRPdUYwbGkwMVFnQ3c9PQo=",
+      "url": "https://summonss7.github.io/duopulse-updates/stable/DuoPulse_2.0.30_x64-setup.exe"
+    }
+  }
+}
