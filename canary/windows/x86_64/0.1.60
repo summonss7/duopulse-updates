@@ -1,11 +1,11 @@
 {
-  "version": "2.0.27",
-  "notes": "DuoPulse 2.0.27 — исправления по итогам комплексной проверки 2.0.26: Ctrl+W и клавиши таб-бара работают на внутренних страницах (история, закладки, настройки); «Размер в Shorts» — значение сразу за слайдером; Android — светлые иконки статус-бара и панели навигации на тёмном интерфейсе.",
-  "pub_date": "2026-12-27T05:50:01.357Z",
+  "version": "2.0.28",
+  "notes": "Починена загрузка файлов по ссылкам target=_blank / window.open (кнопка «Скачать» у вложения письма): файл сохраняется в каталог загрузок DuoPulse и виден в панели «Скачать», пустая вкладка закрывается сама.",
+  "pub_date": "2026-12-27T07:02:33.556Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVROTZxSzNGZkU0SlJ5eXBzVlpyYVkwVWFNQjFxcWxrNGtLNklaYzMxQ20wRlNDaHRzcFJlaW8zbnNXVHJBNWxFMDZzaU9GLy9FalZPN1BLaGtiMU4rVXM0dGpvdzd3bWd3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MzQ5ODMzCWZpbGU6RHVvUHVsc2VfMi4wLjI3X3g2NC1zZXR1cC5leGUJdmVyc2lvbjoyLjAuMjcKRThqd2VMWERDYVdyZjhTbTV5ekhwakdkOHN5R2VVSmdrSDJLL2FxN3B6VndzWWxaZ09LQkhMZURtYTJxYXBCL3JwK0tlanBnbkhKUXpGZE4xblBmQkE9PQo=",
-      "url": "https://summonss7.github.io/duopulse-updates/canary/DuoPulse_2.0.27_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVROTZxSzNGZkU0SmFoaFZWUSt0YkpWMFgwSitXTjJ1T0R4bWFqWjRGVWExc3V4c1NjMUtFSys5RmN1Nm1wMzNuQ1BhOUxTQ2RsNTZLV1Q4RWRhZExoTTI4Zm5HS25JM0FjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MzU0OTUyCWZpbGU6RHVvUHVsc2VfMi4wLjI4X3g2NC1zZXR1cC5leGUJdmVyc2lvbjoyLjAuMjgKMktRaUVDVld0M0VPcDBaOGFEUjQ1UGlYWFdoSndNaXFQSmFXQzcxSFVUQmNyRGZOemh5aG04d0l0OFc1cklKZVFKc05yeDZnUlZ4TDRiVGcxdHZ4QVE9PQo=",
+      "url": "https://summonss7.github.io/duopulse-updates/canary/DuoPulse_2.0.28_x64-setup.exe"
     }
   }
 }
