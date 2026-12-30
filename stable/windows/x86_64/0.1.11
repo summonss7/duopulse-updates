@@ -1,11 +1,11 @@
 {
-  "version": "2.0.31",
-  "notes": "Стенды регрессии приведены к текущему продукту (duopulse-344). Страница ошибки DuoPulse снова показывается во вкладках с историей при сбое сети, отказе прокси и отмене HTTP-авторизации (вместо сырой ERR-страницы Chromium или пустоты). Пункт «Нет (только оригинал)» панели дуо-субтитров исправлен.",
-  "pub_date": "2026-12-27T20:20:45.204Z",
+  "version": "2.0.33",
+  "notes": "duopulse-359: просмотрщик таблиц Excel (.xls/.xlsx), файл «Звірка» NovaGrid открывается",
+  "pub_date": "2026-12-30T13:38:35.894Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVROTZxSzNGZkU0SmYwMi9OdGNYVEdYdDJseHQ3WWJNdG5kUmVOTmpYWEpKdTBoS0lJNzQ1RER2ZllPWVRRYUlacXE4VUt0NU0ySnBlS3dHZktybzkrZ2UvMnZKeVY4eXcwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDAyNjcxCWZpbGU6RHVvUHVsc2VfMi4wLjMxX3g2NC1zZXR1cC5leGUJdmVyc2lvbjoyLjAuMzEKNXVMRWFlNXQzMG91QnA3YTM1ajc1eXUrN2dNeVE2SzhKQWlZYXlSK3hvNndPZGV5Vms4a2lKZVgyWmREcVYzM3EwdnNJRkFPeVp4OTkwLzZCT3BVQnc9PQo=",
-      "url": "https://summonss7.github.io/duopulse-updates/stable/DuoPulse_2.0.31_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVROTZxSzNGZkU0SlhCVnZvejdldStlUkNOZTlqUmJ6VmlvaTlQMnF5NitZVzV6MDFLZlhYU25Ya2RZZE1qbVh5WGQ3VlZqUTUweE0wWTdwVVJJRm1lSmw0ZU13SWdidndRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjM3OTE1CWZpbGU6RHVvUHVsc2VfMi4wLjMzX3g2NC1zZXR1cC5leGUJdmVyc2lvbjoyLjAuMzMKZHNHN1F1ZjV5eXFCWWw3WjJCVmd6aEQyU2l5bnNPRVY1Q2UvbWlDZC9uMEljN0hCQUhhOVViUTBXVkh6a2xGaEppZSthMFZjL0lqandJMW9wL080Q1E9PQo=",
+      "url": "https://summonss7.github.io/duopulse-updates/stable/DuoPulse_2.0.33_x64-setup.exe"
     }
   }
 }
